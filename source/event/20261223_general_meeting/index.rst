@@ -141,4 +141,4 @@ Sphinx-users.jpの会員（Slack参加者）を対象に、`connpass <https://sp
    :width: 80%
    :alt: 総会の集合写真
 
-   2026年総会の参加者のみなさん（仮掲載）
+   2026年総会の参加者のみなさん
